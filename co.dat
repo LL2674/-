@@ -1,0 +1,33 @@
+1,2,0.001,2,10   !ihadron,ibody,ptcut,imode,imass
+0.1,0.08,0.05,0.02,0.01,0.005,0.002,0.001,0.0005,0.0002           
+2,1,4  !imnum,i2bnum,i3bnum
+411,413,0,0,0                 !KF code selected up to 5 type
+1.8695,2.01026,0,0,0     !corresponding mass of KF code
+2,0,0,0,0                         !results of combination of KF code
+3872,0,0,0,0                   !name of new particle
+3.87165,0,0,0,0              !mass of new particle
+0.744,0.744,0,0,0           !para of old coalscence model
+0,0,0,0,0                        !para of old coalscence model
+0.64,0.64,0,0,0               !para of old coalscence model
+0,0,0,0,0                         !para of old coalscence model
+1.,1.,0,0,0                        !statistic factor
+311,301,321,331,0         !para of 3b
+311,301,321,331,0         !para of 3b
+4.18745,4.18263,4.18745,4.18263,0         !para of 3b
+0.804,0.804,0.804,0.804,0         !para of 3b
+0,0,0,0,0                                    !para of 3b
+1.04,1.04,1.04,1.04,0                 !para of 3b
+0,0,0,0,0                                    !para of 3b
+1.0,1.0,1.0,1.0,0                         !para of 3b
+
+************* Annotation **********************
+!ihadron: if to coalscence(0 for not coalscence)
+!ibody: 1for 2b and 3b, 2 for 2b, 3 for 3b
+!ptcut: para of 3b
+!imode<=2, cut-off and dcpc, imode=2, wigner function approach
+!imass: para of 3b
+!second line: para of old coalscence model
+!imnum: select how many types of absolute value of KF code
+!i2bnum: select how many ways of combination of KF code in 2b
+!i3bnum: select how many ways of combination of KF code in 3b
+
